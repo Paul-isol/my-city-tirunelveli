@@ -1,0 +1,10 @@
+<div #containerRef class="animated-title" [ngClass]="containerClass">
+  @for(line of lines;track line){
+
+  <div class="flex-center max-w-full flex-wrap gap-2 px-10 md:gap-3">
+    @for(word of line;track word){
+    <span class="animated-word" [innerHTML]="word"> </span>
+    }
+  </div>
+  }
+</div>

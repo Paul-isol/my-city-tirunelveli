@@ -1,0 +1,24 @@
+<div id="home" class="relative z-10 h-dvh w-screen overflow-hidden bg-blue-75">
+  <div class="absolute-center size-full left-0 right-0 object-center object-cover"
+    style="background-image: url('/sunset.jpg');">
+  </div>
+
+  <div class="flex absolute inset-0 z-40 items-center justify-between px-5 md:px-10">
+    <!-- H1 on the left -->
+    <h1 class="py-10 text-blue-100 text-4xl sm:text-6xl md:text-7xl lg:text-9xl font-bold reem-kufi-fun-title rounded-2xl bg-white/10 border border-white/20 backdrop-blur-md shadow-2xl backdrop-saturate-150 p-4 sm:p-8 md:p-10">
+      <span class="block">My</span>
+      Tirunelveli
+    </h1>
+
+    <!-- Image on the right -->
+     <app-bento-tilt class="border-hsla relative mb-7 h-64 w-full overflow-hidden rounded-full md:h-[65vh] block opacity-50">
+      <app-bento-card
+        [source]="'/header.png'"
+        [title]=""
+        [description]="''"
+        [isComingSoon]="false"
+        containerClass=""
+      ></app-bento-card>
+    </app-bento-tilt>
+  </div>
+</div>

@@ -1,0 +1,34 @@
+<!-- <div class="absolute top-0 left-0 w-full z-10">
+    <div class="flex size-full items-center justify-between p-4 bg-blue-500 backdrop-blur-sm">
+        <h1 class="reem-kufi-fun-title text-2xl">My <span>Tirunelveli</span></h1>
+        <ul class="flex gap-6 mr-10">
+            <a href="#Header" class="cursor-pointer nav-hover-btn font-semibold">Home</a>
+            <a href="#Header" class="cursor-pointer nav-hover-btn font-semibold">Home</a>
+            <a href="#Header" class="cursor-pointer nav-hover-btn font-semibold">Home</a>
+            <a href="#Header" class="cursor-pointer nav-hover-btn font-semibold">Home</a>
+        </ul>
+        <button class="hidden md:block bg-white text-blue-500 font-semibold px-4 py-2 rounded-full hover:bg-gray-200 transition">Login</button>
+    </div>
+</div> -->
+<div
+  #navContainer
+  class="fixed inset-x-0 top-4 z-50 h-16 border-none transition-all duration-700 sm:inset-x-6"
+>
+  <header class="absolute top-1/2 w-full -translate-y-1/2">
+    <nav class="flex size-full items-center justify-between p-4">
+      <div class="flex items-center gap-7">
+        
+        <h1 class="reem-kufi-fun-title text-2xl bg-white rounded-full p-2">My City</h1>
+      </div>
+      <div class="flex h-full items-center">
+        <div class="hidden md:block">
+          @for(item of navItems;track item){
+          <a class="nav-hover-btn" [href]="'#' + item.toLowerCase()">{{
+            item
+          }}</a>
+          }
+        </div>
+      </div>
+    </nav>
+  </header>
+</div>

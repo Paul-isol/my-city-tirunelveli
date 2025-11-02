@@ -1,0 +1,32 @@
+<div class="relative size-full">
+  <img [src]="source" alt="bento-image" class="absolute left-0 top-0 size-full object-cover object-center">
+  
+  <div class="relative z-10 flex size-full flex-col justify-between p-5 text-blue-50">
+    <div class="rounded-xl p-4"[ngClass]="containerClass">
+      <h1 class="bento-title special-font" [innerHTML]="title"></h1>
+      
+      @if (description) {
+        <p class="mt-3 max-w-64 text-xs md:text-base">{{ description }}</p>
+      }
+    </div>
+
+    @if (isComingSoon) {
+      <div
+        #hoverButton
+        (mousemove)="handleMouseMove($event)"
+        (mouseenter)="handleMouseEnter()"
+        (mouseleave)="handleMouseLeave()"
+        class="border-hsla relative flex w-fit cursor-pointer items-center gap-1 overflow-hidden rounded-full bg-black px-5 py-2 text-xs uppercase text-white/20"
+      >
+        <div
+          class="pointer-events-none absolute -inset-px opacity-0 transition duration-300"
+          [style.opacity]="hoverOpacity"
+          [style.background]="'radial-gradient(100px circle at ' + cursorPosition.x + 'px ' + cursorPosition.y + 'px, #656fe288, #00000026)'"
+        ></div>
+        
+        <!-- <ti-location-arrow class="relative z-20"></ti-location-arrow> -->
+        <p class="relative z-20">Read More</p>
+      </div>
+    }
+  </div>
+</div>
