@@ -12,7 +12,7 @@ export class Features {
   getFeatureTitle(feature: number): string {
     const titles: { [key: number]: string } = {
       1: 'Temples',
-      2: 'Highways',
+      2: 'Roads',
       3: 'Foods',
       4: 'Culture'
     };

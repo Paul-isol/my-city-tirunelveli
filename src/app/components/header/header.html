@@ -1,24 +1,47 @@
-<div id="home" class="relative z-10 h-dvh w-screen overflow-hidden bg-blue-75">
-  <div class="absolute-center size-full left-0 right-0 object-center object-cover"
-    style="background-image: url('/sunset.jpg');">
+<div id="home"
+  class="relative h-dvh w-screen overflow-hidden">
+
+  <!-- Background Layer -->
+  <div class="absolute inset-0 bg-cover bg-center bg-no-repeat transition-all duration-700"
+       [style.background-image]="'url(' + currentBg + ')'">
   </div>
+  <div class="absolute inset-0 bg-black/50 backdrop-blur-sm"></div>
 
-  <div class="flex absolute inset-0 z-40 items-center justify-between px-5 md:px-10">
-    <!-- H1 on the left -->
-    <h1 class="py-10 text-blue-100 text-4xl sm:text-6xl md:text-7xl lg:text-9xl font-bold reem-kufi-fun-title rounded-2xl bg-white/10 border border-white/20 backdrop-blur-md shadow-2xl backdrop-saturate-150 p-4 sm:p-8 md:p-10">
-      <span class="block">My</span>
-      Tirunelveli
-    </h1>
+  <!-- Foreground -->
+  <div class="relative z-40 flex items-center h-full px-6 md:px-14 gap-10">
 
-    <!-- Image on the right -->
-     <app-bento-tilt class="border-hsla relative mb-7 h-64 w-full overflow-hidden rounded-full md:h-[65vh] block opacity-50">
-      <app-bento-card
-        [source]="'/header.png'"
-        [title]=""
-        [description]="''"
-        [isComingSoon]="false"
-        containerClass=""
-      ></app-bento-card>
-    </app-bento-tilt>
+    <!-- LEFT TITLE -->
+    <div class="text-white space-y-6 flex-1 max-w-[45%]">
+      <om-word-pullup
+        [words]="['My City', 'Tirunelveli']"
+        [animateOnView]="true"
+        styleClass="word-pullup-text"
+        class="text-4xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-bold leading-tight reem-kufi-fun-title">
+      </om-word-pullup>
+
+      <p class="text-lg md:text-2xl text-blue-100/80 max-w-md">
+        Where heritage flows like the Tamirabarani — alive in every street, temple and flavour.
+      </p>
+    </div>
+
+    <!-- VERTICAL DIVIDER -->
+    <div class="hidden md:flex flex-col items-center">
+      <div class="w-px h-48 bg-white/40"></div>
+      <span class="text-white text-lg font-bold rotate-90 tracking-widest my-1 opacity-70">•••</span>
+      <div class="w-px h-48 bg-white/40"></div>
+    </div>
+
+    <!-- FULL HEIGHT SLIDER (takes remaining space) -->
+    <div class="hidden md:flex flex-col flex-1 items-center justify-center">
+  <img
+    [src]="bgImages[nextIndex]"
+    class="next-preview-img rounded-xl cursor-pointer"
+    (click)="goToNextSlide()">
+</div>
+
+
   </div>
 </div>
+  
+
+

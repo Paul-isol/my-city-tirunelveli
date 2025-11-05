@@ -28,6 +28,7 @@
     "@angular/forms": "^20.3.0",
     "@angular/platform-browser": "^20.3.0",
     "@angular/router": "^20.3.0",
+    "@omnedia/ngx-word-pullup": "^3.0.0",
     "@tailwindcss/postcss": "^4.1.16",
     "gsap": "^3.13.0",
     "postcss": "^8.5.6",
